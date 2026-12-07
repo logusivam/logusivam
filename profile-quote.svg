@@ -9,7 +9,7 @@
   
   <text x="20" y="55" class="symbol-decor">“</text>
   
-  <text x="60" y="52" class="quote-txt">Always remember: refactoring is not a chore; it is an architectural investment — scale responsibly.</text>
+  <text x="60" y="52" class="quote-txt">For clean architectures, great developers do not build features; they solve user friction blocks — scale responsibly.</text>
   
   <text x="760" y="80" text-anchor="end" class="author-txt">- Loganathan G P</text>
 </svg>
