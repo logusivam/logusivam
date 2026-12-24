@@ -9,7 +9,7 @@
   
   <text x="20" y="55" class="symbol-decor">“</text>
   
-  <text x="60" y="52" class="quote-txt">In software development, code layout defines mental clarity — prioritize system stability.</text>
+  <text x="60" y="52" class="quote-txt">For clean architectures, simplicity is the soul of efficiency — choose simplicity.</text>
   
   <text x="760" y="80" text-anchor="end" class="author-txt">- Loganathan G P</text>
 </svg>
